@@ -1,3 +1,9 @@
+def get_number(prompt):
+  while True:
+    try:
+      return float(input(prompt))
+    except ValueEror:
+      print("Ошибка: введите число")
 def add(a, b):
   return a + b
 def substract(a, b):
