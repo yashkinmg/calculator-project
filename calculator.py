@@ -9,3 +9,10 @@ def divide(a, b):
     return a / b
   else:
     return "Ошибка: деление на ноль"
+def power(a, b):
+  return a ** b
+def square_root(a):
+  return a ** 0.5
+
+print("Простой калькулятор")
+print("Доступные операции: +, -, *, /")
